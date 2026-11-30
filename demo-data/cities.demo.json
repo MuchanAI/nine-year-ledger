@@ -1,0 +1,167 @@
+{
+  "arcs": [
+    [
+      "Harbor City · North Dock",
+      "Cloud Town"
+    ],
+    [
+      "Harbor City · North Dock",
+      "Stonebridge"
+    ],
+    [
+      "Harbor City · North Dock",
+      "Maple Town"
+    ],
+    [
+      "Cloud Town",
+      "Lakeview"
+    ],
+    [
+      "Riverton",
+      "Canal City"
+    ]
+  ],
+  "bases": [
+    {
+      "firstYear": 2017,
+      "lat": 34.1,
+      "lng": 118.4,
+      "name": "Harbor City · North Dock",
+      "note": "Sample: hometown base across all nine sample years; 210 sample food-delivery orders in the first stage.",
+      "spend": 1234.56,
+      "spendNote": "Sample: local spending, verifiable from the ledger",
+      "stay": "Span about 3 years of orders (sample)",
+      "type": "base"
+    },
+    {
+      "firstYear": 2018,
+      "lat": 30.5,
+      "lng": 91.0,
+      "name": "Maple Town",
+      "note": "Sample: long-stay base, about two years; 180 sample food-delivery orders.",
+      "spend": 987.65,
+      "spendNote": "Sample: local spending, verifiable from the ledger",
+      "stay": "Span about 2 years of orders (sample)",
+      "type": "base"
+    }
+  ],
+  "domestic": [
+    {
+      "firstYear": 2019,
+      "lat": 35.2,
+      "lng": 119.6,
+      "name": "Cloud Town",
+      "note": "Sample: 4 trips over nine years, 21 days total, $2,345.67 (sample).",
+      "spend": 2345.67,
+      "spendNote": "Sample: hotels + flights + local spending, verifiable from the ledger",
+      "stay": "39 days over 6 trips (sample)",
+      "type": "visited"
+    },
+    {
+      "firstYear": 2021,
+      "lat": 31.2,
+      "lng": 121.4,
+      "name": "Lakeview",
+      "note": "Sample: weekend trip, 2 nights, hotel $210.98 (sample).",
+      "spend": 345.67,
+      "spendNote": "Sample: hotel + local spending, verifiable from the ledger",
+      "stay": "2 nights",
+      "type": "visited"
+    },
+    {
+      "firstYear": 2020,
+      "lat": 39.7,
+      "lng": 116.2,
+      "name": "Stonebridge",
+      "note": "Sample: 3 trips, 5 nights total, hotel $456.78 (sample).",
+      "spend": 789.01,
+      "spendNote": "Sample: hotels + flights + local spending, verifiable from the ledger",
+      "stay": "5 nights over 3 trips (sample)",
+      "type": "visited"
+    },
+    {
+      "firstYear": 2022,
+      "lat": 23.4,
+      "lng": 113.6,
+      "name": "Sunfield",
+      "note": "Sample: one trip, 3 nights, hotel $234.56 (sample).",
+      "spend": 456.78,
+      "spendNote": "Sample: hotel + local spending, verifiable from the ledger",
+      "stay": "3 nights",
+      "type": "visited"
+    }
+  ],
+  "ghost_unconfirmed": [
+    {
+      "firstYear": 2024,
+      "lat": 37.5,
+      "lng": -122.1,
+      "name": "Fogport",
+      "note": "Sample: one hotel night booked then cancelled, $109.87 (sample). Went there or not — to be confirmed.",
+      "spend": 109.87,
+      "spendNote": "Sample: cancelled booking amount",
+      "stay": "0 days — never went (sample)",
+      "type": "ghost"
+    }
+  ],
+  "international": [
+    {
+      "firstYear": 2024,
+      "lat": 48.6,
+      "lng": 2.1,
+      "name": "Riverton",
+      "note": "Sample: ten-city tour, 4 nights, hotel $432.10 (sample).",
+      "spend": 876.54,
+      "spendNote": "Sample: hotel + flight + local spending, verifiable from the ledger",
+      "stay": "4 nights",
+      "type": "visited"
+    },
+    {
+      "firstYear": 2024,
+      "lat": 52.1,
+      "lng": 4.7,
+      "name": "Canal City",
+      "note": "Sample: ten-city tour, 3 nights, hotel $321.09 (sample).",
+      "spend": 654.32,
+      "spendNote": "Sample: hotel + flight + local spending, verifiable from the ledger",
+      "stay": "3 nights",
+      "type": "visited"
+    },
+    {
+      "firstYear": 2023,
+      "lat": 1.2,
+      "lng": 103.6,
+      "name": "Island Bay",
+      "note": "Sample: group tour, 6 days, package $543.21 (sample).",
+      "spend": 543.21,
+      "spendNote": "Sample: whole-trip package, not split",
+      "stay": "6 days (group tour)",
+      "type": "visited"
+    }
+  ],
+  "note": "SAMPLE DATA — every city, amount, and date in this file is invented. Coordinates are city-level approximations, not exact addresses. Arc endpoint names must match city 'name' values character-for-character, or the route line will silently fail to draw.",
+  "parallel_universe": [
+    {
+      "firstYear": 2021,
+      "lat": 30.4,
+      "lng": 90.6,
+      "name": "Snow Lake",
+      "note": "Sample: two-day tour cancelled, $161.80 (sample). The trip that never happened.",
+      "spend": 161.8,
+      "spendNote": "Sample: cancelled amount",
+      "stay": "0 days — never went (sample)",
+      "type": "ghost"
+    },
+    {
+      "firstYear": 2023,
+      "lat": 40.4,
+      "lng": 94.9,
+      "name": "Desert Oasis",
+      "note": "Sample: desert trip cancelled, $369.90 (sample). The trip that never happened.",
+      "spend": 369.9,
+      "spendNote": "Sample: cancelled amount",
+      "stay": "0 days — never went (sample)",
+      "type": "ghost"
+    }
+  ]
+}

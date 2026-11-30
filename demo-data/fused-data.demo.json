@@ -1,0 +1,318 @@
+{
+  "actions": [
+    {
+      "action": "Sample: ask the travel platform for the missing hotel receipt for the Riverton stay.",
+      "done": false,
+      "id": "a1"
+    },
+    {
+      "action": "Sample: export next month's payment statement as CSV, not PDF.",
+      "done": false,
+      "id": "a2"
+    },
+    {
+      "action": "Sample: confirm whether the Fogport hotel night was booked for someone else.",
+      "done": false,
+      "id": "a3"
+    }
+  ],
+  "fun_facts": [
+    {
+      "fact": "Sample: the most-ordered shop in the sample data is Burger Barn, 41 orders.",
+      "source": "taste (sample)"
+    },
+    {
+      "fact": "Sample: one brand was ordered 7 days in a row in the sample data.",
+      "source": "patterns (sample)"
+    }
+  ],
+  "meta": {
+    "data_as_of": "Sample data — no real cutoff date",
+    "demo": true,
+    "note": "SAMPLE DATA. Every platform name, city, amount, date, and brand in this file is invented. It mirrors the field structure of a real fused ledger so you can see how the pieces fit. Replace every value with your own.",
+    "title": "Nine-Year Ledger (Sample Data)"
+  },
+  "missing_data": [
+    {
+      "item": "Sample: payment-app statements for the first eight sample years are not included.",
+      "status": "to collect"
+    },
+    {
+      "item": "Sample: two food-delivery orders have no order number; temporary keys were built from date + amount + shop.",
+      "status": "noted"
+    }
+  ],
+  "november": {
+    "daily_avg_ex_one_off": 41.15,
+    "days_counted": 30,
+    "days_over_30": 11,
+    "note": "Sample: one sample month. The one-off item ($543.21, sample) is excluded from the daily average. Daily average divides by 30 calendar days — always state the day count.",
+    "total_out": 1234.56,
+    "total_out_ex_one_off": 1234.56
+  },
+  "open_questions": [
+    {
+      "question": "Sample: was the Fogport hotel night booked for someone else, or is it a billing error?",
+      "status": "to confirm"
+    },
+    {
+      "question": "Sample: did the sample traveler actually visit Fogport, or only buy a souvenir?",
+      "status": "to confirm"
+    }
+  ],
+  "overview": {
+    "note": "Sample: each platform keeps its own caliber. Shop A and Shop C report amounts actually paid; Shop B and Travel E report amounts shown on the page; Food D mixes totals, paid amounts, and room rates. Never add the five amounts into one total.",
+    "platforms": [
+      {
+        "amount_caliber": "amount actually paid",
+        "platform": "Shop A (sample)",
+        "success_amount": 8765.43,
+        "success_rows": 610,
+        "total_amount": 9123.45,
+        "total_rows": 640
+      },
+      {
+        "amount_caliber": "amount shown on page",
+        "platform": "Shop B (sample)",
+        "success_amount": 5432.1,
+        "success_rows": 420,
+        "total_amount": 5678.9,
+        "total_rows": 433
+      },
+      {
+        "amount_caliber": "amount actually paid",
+        "platform": "Shop C (sample)",
+        "success_amount": 3456.78,
+        "success_rows": 380,
+        "total_amount": 3987.65,
+        "total_rows": 402
+      },
+      {
+        "amount_caliber": "mixed: total / paid / room rate",
+        "platform": "Food D (sample)",
+        "success_amount": 2345.67,
+        "success_rows": 2400,
+        "total_amount": 2456.78,
+        "total_rows": 2450
+      },
+      {
+        "amount_caliber": "amount shown on page",
+        "platform": "Travel E (sample)",
+        "success_amount": 1234.56,
+        "success_rows": 95,
+        "total_amount": 1357.9,
+        "total_rows": 118
+      }
+    ],
+    "total_rows_sample": 3281
+  },
+  "patterns": [
+    {
+      "pattern": "Sample: orders peak at 11:00 (180 orders) and 21:00 (165 orders); 4.1% fall between midnight and 5 AM.",
+      "sample_size": "2,450 sample food-delivery orders",
+      "title": "Ordering hours"
+    },
+    {
+      "pattern": "Sample: the average food-delivery order rose from $12.34 in the first sample year to $18.76 in the last.",
+      "sample_size": "2,450 sample orders",
+      "title": "Average order size over time"
+    },
+    {
+      "pattern": "Sample: about 1 in 4 sample flight bookings were cancelled.",
+      "sample_size": "48 sample flight bookings",
+      "title": "Flight cancellation rate"
+    }
+  ],
+  "predictions": [
+    {
+      "check_date": "2027-02-15",
+      "confidence": "60% (sample)",
+      "prediction": "Sample: food-delivery spending will stay the top category next month, based on nine sample years of habit.",
+      "status": "open"
+    },
+    {
+      "check_date": "2027-04-15",
+      "confidence": "55% (sample)",
+      "prediction": "Sample: the next overseas trip will cost more than the last one, based on the sample trend.",
+      "status": "open"
+    }
+  ],
+  "reconciliation": [
+    {
+      "case": "Sample: two-week spending was 'about $650'. Checked: $654.32 including the first day. Closed as correct.",
+      "status": "closed"
+    },
+    {
+      "case": "Sample: the most expensive hotel night was $310.50. Checked against the order table: confirmed.",
+      "status": "closed"
+    },
+    {
+      "case": "Sample: was the Fogport booking a billing error? No evidence yet.",
+      "status": "to confirm"
+    }
+  ],
+  "stages": [
+    {
+      "desc": "Sample: hometown base; every holiday back home across nine sample years.",
+      "end": "2018-06-30",
+      "id": "hometown",
+      "food_orders_sample": 210,
+      "name": "Hometown Years",
+      "range": "Year 1–Year 2",
+      "start": "2017-01-01",
+      "top_shops_sample": [
+        "Burger Barn",
+        "Noodle Corner",
+        "Coffee Cart"
+      ]
+    },
+    {
+      "desc": "Sample: about two years living in a mountain town.",
+      "end": "2020-06-30",
+      "id": "mountain",
+      "food_orders_sample": 430,
+      "name": "Mountain Town Residency",
+      "range": "Year 2–Year 4",
+      "start": "2018-07-01",
+      "top_shops_sample": [
+        "Chicken Rice House",
+        "Tea House",
+        "Burger Barn"
+      ]
+    },
+    {
+      "desc": "Sample: four campus years in Harbor City.",
+      "end": "2024-06-30",
+      "id": "campus",
+      "food_orders_sample": 980,
+      "name": "Harbor City Campus Years",
+      "range": "Year 4–Year 8",
+      "start": "2020-09-01",
+      "top_shops_sample": [
+        "Noodle Corner",
+        "Burger Barn",
+        "Taco Truck"
+      ]
+    },
+    {
+      "desc": "Sample: overseas trips burst across four sample years.",
+      "end": "2026-04-30",
+      "id": "overseas",
+      "food_orders_sample": 120,
+      "name": "Overseas Burst",
+      "range": "Year 6–Year 9",
+      "start": "2023-01-01",
+      "top_shops_sample": [
+        "Coffee Cart",
+        "Tea House",
+        "Burger Barn"
+      ]
+    },
+    {
+      "desc": "Sample: two-city dual-track life in the last sample year.",
+      "end": "2026-11-15",
+      "id": "metro",
+      "food_orders_sample": 95,
+      "name": "Metro Dual-Track",
+      "range": "Year 9",
+      "start": "2026-08-15",
+      "top_shops_sample": [
+        "Coffee Cart",
+        "Noodle Corner",
+        "Burger Barn"
+      ]
+    }
+  ],
+  "taste": {
+    "brands": [
+      {
+        "count": 41,
+        "name": "Burger Barn (sample)"
+      },
+      {
+        "count": 36,
+        "name": "Chicken Rice House (sample)"
+      },
+      {
+        "count": 33,
+        "name": "Noodle Corner (sample)"
+      },
+      {
+        "count": 28,
+        "name": "Coffee Cart (sample)"
+      },
+      {
+        "count": 21,
+        "name": "Tea House (sample)"
+      },
+      {
+        "count": 17,
+        "name": "Taco Truck (sample)"
+      }
+    ],
+    "hourly_peak": {
+      "peak_11": 180,
+      "peak_21": 165
+    },
+    "note": "Sample: brands and counts are invented. Grouping runs on shop-name keywords fixed before counting."
+  },
+  "trips": {
+    "list": [
+      {
+        "cities": [
+          "Cloud Town"
+        ],
+        "end": "2025-05-14",
+        "id": "t01",
+        "start": "2025-05-08",
+        "total": 1234.56,
+        "what": "Sample: hotel $876.54 + local spending $358.02"
+      },
+      {
+        "cities": [
+          "Riverton",
+          "Canal City"
+        ],
+        "end": "2024-10-08",
+        "id": "t02",
+        "start": "2024-09-02",
+        "total": 2841.55,
+        "what": "Sample: flights $1,234.56 + hotels $1,234.56 + local spending $372.43"
+      },
+      {
+        "cities": [
+          "Island Bay"
+        ],
+        "end": "2022-06-16",
+        "id": "t03",
+        "start": "2022-06-11",
+        "total": 543.21,
+        "what": "Sample: group tour package, whole-trip price, not split"
+      },
+      {
+        "cities": [
+          "Lakeview"
+        ],
+        "end": "2025-11-06",
+        "id": "t04",
+        "start": "2025-11-03",
+        "total": 987.65,
+        "what": "Sample: hotel $654.32 + local spending $333.33"
+      },
+      {
+        "cities": [
+          "Stonebridge",
+          "Sunfield"
+        ],
+        "end": "2023-10-14",
+        "id": "t05",
+        "start": "2023-10-09",
+        "total": 1923.4,
+        "what": "Sample: flights $876.54 + hotels $765.43 + local spending $281.43"
+      }
+    ],
+    "note": "Sample: 5 sample trips (a real ledger may hold 27 or any other count). Each trip's total traces back to the order tables. Package trips stay whole-trip.",
+    "total_sample": 8530.37,
+    "total_trips_sample": 5
+  }
+}
